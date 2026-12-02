@@ -15,8 +15,8 @@ bound of 0.15 m.
 has run on one macOS machine.
 
 <p align="center">
-  <img src="results/figures/e1-error-over-time.svg" width="820" alt="Horizontal and vertical position error of the published pose against the simulator's pose over the scored window, four runs"><br>
-  <em>E1 over the scored window: one line per flight, horizontal error above and vertical below, against the declared bounds. Drawn from the receipts by <code>scripts/plot_results.py</code>.</em>
+  <img src="docs/assets/c1-flight.gif" width="860" alt="A drone flying the two-waypoint route as a line drawing, its estimated path in red over the simulator's true path in grey"><br>
+  <em>Flight C1, drawn from its log: the estimated path in red, the simulator's true path in grey. The log carries positions, not attitude.</em>
 </p>
 
 ## Why this exists
@@ -94,6 +94,11 @@ python -m embodied localize-check --config configs/first_indoor.yaml --mode sens
 
 E1 is the published pose against the simulator's pose during the scored window
 (takeoff to landing), sample by sample, joined within 100 ms:
+
+<p align="center">
+  <img src="results/figures/e1-error-over-time.svg" width="820" alt="Horizontal and vertical position error of the published pose against the simulator's pose over the scored window, four runs"><br>
+  <em>E1 over the scored window: one line per flight, horizontal error above and vertical below, against the declared bounds. Drawn from the receipts by <code>scripts/plot_results.py</code>.</em>
+</p>
 
 | Run | Joined samples (unjoined) | p95 horizontal (m) | max horizontal (m) | p95 vertical (m) | max vertical (m) |
 | --- | --- | --- | --- | --- | --- |
