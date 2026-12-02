@@ -1,0 +1,110 @@
+{
+  "EK3_SRC1_POSXY": {
+    "outcome": "answered",
+    "value": 6.0,
+    "expected": 6.0,
+    "source": "merged compat_ekf.parm"
+  },
+  "EK3_SRC1_VELXY": {
+    "outcome": "answered",
+    "value": 6.0,
+    "expected": 6.0,
+    "source": "merged compat_ekf.parm"
+  },
+  "EK3_SRC1_POSZ": {
+    "outcome": "answered",
+    "value": 6.0,
+    "expected": 6.0,
+    "source": "merged compat_ekf.parm"
+  },
+  "EK3_SRC1_YAW": {
+    "outcome": "answered",
+    "value": 6.0,
+    "expected": 6.0,
+    "source": "merged compat_ekf.parm"
+  },
+  "EK3_SRC1_VELZ": {
+    "outcome": "answered",
+    "value": 6.0,
+    "expected": 6.0,
+    "source": "merged compat_ekf.parm"
+  },
+  "VISO_TYPE": {
+    "outcome": "answered",
+    "value": 1.0,
+    "expected": 1.0,
+    "source": "merged compat_ekf.parm"
+  },
+  "COMPASS_USE": {
+    "outcome": "answered",
+    "value": 0.0,
+    "expected": 0.0,
+    "source": "merged compat_ekf.parm"
+  },
+  "GPS1_TYPE": {
+    "outcome": "answered",
+    "value": 0.0,
+    "expected": 0.0,
+    "source": "p01l_sensor.parm"
+  },
+  "GPS2_TYPE": {
+    "outcome": "answered",
+    "value": 0.0,
+    "expected": 0.0,
+    "source": "p01l_sensor.parm"
+  },
+  "VISO_DELAY_MS": {
+    "outcome": "answered",
+    "value": 20.0,
+    "expected": 20.0,
+    "source": "p01l_sensor.parm"
+  },
+  "VISO_QUAL_MIN": {
+    "outcome": "answered",
+    "value": 0.0,
+    "expected": 0.0,
+    "source": "p01l_sensor.parm"
+  },
+  "FS_EKF_ACTION": {
+    "outcome": "answered",
+    "value": 1.0,
+    "expected": 1.0,
+    "source": "p01l_sensor.parm"
+  },
+  "EK3_SRC2_POSXY": {
+    "outcome": "answered",
+    "value": 0.0,
+    "expected": 0.0,
+    "source": "the firmware's own defaults, observed from the vehicle"
+  },
+  "EK3_SRC2_VELXY": {
+    "outcome": "answered",
+    "value": 0.0,
+    "expected": 0.0,
+    "source": "the firmware's own defaults, observed from the vehicle"
+  },
+  "EK3_SRC2_YAW": {
+    "outcome": "answered",
+    "value": 0.0,
+    "expected": 0.0,
+    "source": "the firmware's own defaults, observed from the vehicle"
+  },
+  "EK3_SRC3_POSXY": {
+    "outcome": "answered",
+    "value": 0.0,
+    "expected": 0.0,
+    "source": "the firmware's own defaults, observed from the vehicle"
+  },
+  "EK3_SRC3_VELXY": {
+    "outcome": "answered",
+    "value": 0.0,
+    "expected": 0.0,
+    "source": "the firmware's own defaults, observed from the vehicle"
+  },
+  "EK3_SRC3_YAW": {
+    "outcome": "answered",
+    "value": 0.0,
+    "expected": 0.0,
+    "source": "the firmware's own defaults, observed from the vehicle"
+  }
+}

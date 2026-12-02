@@ -1,0 +1,20 @@
+# Source, configuration and recorded results are shared. Everything below is a
+# build product or local state and stays on the machine that produced it.
+
+# Local-only: Webots, the ArduPilot clone, the OpenVINS build tree, run outputs
+work/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# macOS and local noise
+.DS_Store
+*.log

@@ -1,0 +1,416 @@
+{
+  "receipt_version": "receipt-1",
+  "stage_id": "P01-L",
+  "code_revision": "3698fd3243333c1c3350f7f181f63d2920730a03-dirty",
+  "config_hash": "e18d8935ed89d6fd98fdf687161a1b71cbaa1bbd46ce000f9b09b2ce96aebebc",
+  "status": "complete",
+  "gate_status": "pass",
+  "episode_id": null,
+  "trial_group_id": null,
+  "sensor_mode": "sensor-derived",
+  "artifacts": [
+    {
+      "path": "run-a/environment.json",
+      "sha256": "32df6cc78df0a7b4cd9a711c5a44bc2b336b8acd8e9f6beafc6d6b9d91861976",
+      "bytes": 585
+    },
+    {
+      "path": "run-a/estimator.log",
+      "sha256": "f9f5f863dcc6e9f8ceca389f16b842f82a94c25cb46cda28fc9d79b27ff43857",
+      "bytes": 85814
+    },
+    {
+      "path": "run-a/estimator-feed.jsonl",
+      "sha256": "7b2ed4fd23fd34fa5910a96f9cac8b8f374276ececd3d1e17129b66a2406a728",
+      "bytes": 2384121
+    },
+    {
+      "path": "run-a/webots.log",
+      "sha256": "d559d619f11fa557a2d84e0e5cdf93802f9fb7b440096bcc241ce8c7461f3fae",
+      "bytes": 1076
+    },
+    {
+      "path": "run-a/sitl.log",
+      "sha256": "66d2664f07d218141b450396f80a4124136810e9818688a04486ac0452c01271",
+      "bytes": 1427
+    },
+    {
+      "path": "run-a/vision-pose-feed.json",
+      "sha256": "3849b9ce52f295d974d154f8238432df17780fccb98ab3ac3450220b2520f674",
+      "bytes": 79
+    },
+    {
+      "path": "run-a/connection.json",
+      "sha256": "d7ab05796177e4051aca9c66310581b935fe29de8a20562428e50057f07d12e2",
+      "bytes": 1376
+    },
+    {
+      "path": "run-a/mavlink.jsonl",
+      "sha256": "371c53d9916023a40431384cd15172d23ee6fe3ddc251e2bd2aebffba82ad697",
+      "bytes": 4391660
+    },
+    {
+      "path": "run-a/pairs/00001-left.ppm",
+      "sha256": "a2ef9c6042f270281de995bcd3931b83b6c3d1e660d9391ea400a6a3874d19c6",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00001-right.ppm",
+      "sha256": "58a2a8ad8f783107d4c97b53355928a885811af9fe7f47ef4c91be856e5901d3",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00002-left.ppm",
+      "sha256": "a2ef9c6042f270281de995bcd3931b83b6c3d1e660d9391ea400a6a3874d19c6",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00002-right.ppm",
+      "sha256": "58a2a8ad8f783107d4c97b53355928a885811af9fe7f47ef4c91be856e5901d3",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00003-left.ppm",
+      "sha256": "a2ef9c6042f270281de995bcd3931b83b6c3d1e660d9391ea400a6a3874d19c6",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00003-right.ppm",
+      "sha256": "58a2a8ad8f783107d4c97b53355928a885811af9fe7f47ef4c91be856e5901d3",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00004-left.ppm",
+      "sha256": "a2ef9c6042f270281de995bcd3931b83b6c3d1e660d9391ea400a6a3874d19c6",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00004-right.ppm",
+      "sha256": "58a2a8ad8f783107d4c97b53355928a885811af9fe7f47ef4c91be856e5901d3",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00005-left.ppm",
+      "sha256": "a2ef9c6042f270281de995bcd3931b83b6c3d1e660d9391ea400a6a3874d19c6",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00005-right.ppm",
+      "sha256": "58a2a8ad8f783107d4c97b53355928a885811af9fe7f47ef4c91be856e5901d3",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00006-left.ppm",
+      "sha256": "a2ef9c6042f270281de995bcd3931b83b6c3d1e660d9391ea400a6a3874d19c6",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00006-right.ppm",
+      "sha256": "58a2a8ad8f783107d4c97b53355928a885811af9fe7f47ef4c91be856e5901d3",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00007-left.ppm",
+      "sha256": "a2ef9c6042f270281de995bcd3931b83b6c3d1e660d9391ea400a6a3874d19c6",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00007-right.ppm",
+      "sha256": "58a2a8ad8f783107d4c97b53355928a885811af9fe7f47ef4c91be856e5901d3",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00008-left.ppm",
+      "sha256": "a2ef9c6042f270281de995bcd3931b83b6c3d1e660d9391ea400a6a3874d19c6",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00008-right.ppm",
+      "sha256": "58a2a8ad8f783107d4c97b53355928a885811af9fe7f47ef4c91be856e5901d3",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00009-left.ppm",
+      "sha256": "a2ef9c6042f270281de995bcd3931b83b6c3d1e660d9391ea400a6a3874d19c6",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00009-right.ppm",
+      "sha256": "58a2a8ad8f783107d4c97b53355928a885811af9fe7f47ef4c91be856e5901d3",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00010-left.ppm",
+      "sha256": "a2ef9c6042f270281de995bcd3931b83b6c3d1e660d9391ea400a6a3874d19c6",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00010-right.ppm",
+      "sha256": "58a2a8ad8f783107d4c97b53355928a885811af9fe7f47ef4c91be856e5901d3",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00011-left.ppm",
+      "sha256": "a2ef9c6042f270281de995bcd3931b83b6c3d1e660d9391ea400a6a3874d19c6",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00011-right.ppm",
+      "sha256": "58a2a8ad8f783107d4c97b53355928a885811af9fe7f47ef4c91be856e5901d3",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/params-applied.json",
+      "sha256": "60c22b27cf82f92798b37e08c974fcb92b404d0482a0418c4d3288a261fbe467",
+      "bytes": 2514
+    },
+    {
+      "path": "run-a/pairs/00012-left.ppm",
+      "sha256": "a2ef9c6042f270281de995bcd3931b83b6c3d1e660d9391ea400a6a3874d19c6",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00012-right.ppm",
+      "sha256": "58a2a8ad8f783107d4c97b53355928a885811af9fe7f47ef4c91be856e5901d3",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00013-left.ppm",
+      "sha256": "a2ef9c6042f270281de995bcd3931b83b6c3d1e660d9391ea400a6a3874d19c6",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00013-right.ppm",
+      "sha256": "58a2a8ad8f783107d4c97b53355928a885811af9fe7f47ef4c91be856e5901d3",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00014-left.ppm",
+      "sha256": "a2ef9c6042f270281de995bcd3931b83b6c3d1e660d9391ea400a6a3874d19c6",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00014-right.ppm",
+      "sha256": "58a2a8ad8f783107d4c97b53355928a885811af9fe7f47ef4c91be856e5901d3",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00015-left.ppm",
+      "sha256": "a2ef9c6042f270281de995bcd3931b83b6c3d1e660d9391ea400a6a3874d19c6",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00015-right.ppm",
+      "sha256": "58a2a8ad8f783107d4c97b53355928a885811af9fe7f47ef4c91be856e5901d3",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00016-left.ppm",
+      "sha256": "a2ef9c6042f270281de995bcd3931b83b6c3d1e660d9391ea400a6a3874d19c6",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00016-right.ppm",
+      "sha256": "58a2a8ad8f783107d4c97b53355928a885811af9fe7f47ef4c91be856e5901d3",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00017-left.ppm",
+      "sha256": "a2ef9c6042f270281de995bcd3931b83b6c3d1e660d9391ea400a6a3874d19c6",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00017-right.ppm",
+      "sha256": "58a2a8ad8f783107d4c97b53355928a885811af9fe7f47ef4c91be856e5901d3",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00018-left.ppm",
+      "sha256": "a2ef9c6042f270281de995bcd3931b83b6c3d1e660d9391ea400a6a3874d19c6",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00018-right.ppm",
+      "sha256": "58a2a8ad8f783107d4c97b53355928a885811af9fe7f47ef4c91be856e5901d3",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00019-left.ppm",
+      "sha256": "a2ef9c6042f270281de995bcd3931b83b6c3d1e660d9391ea400a6a3874d19c6",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00019-right.ppm",
+      "sha256": "58a2a8ad8f783107d4c97b53355928a885811af9fe7f47ef4c91be856e5901d3",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00020-left.ppm",
+      "sha256": "a2ef9c6042f270281de995bcd3931b83b6c3d1e660d9391ea400a6a3874d19c6",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00020-right.ppm",
+      "sha256": "58a2a8ad8f783107d4c97b53355928a885811af9fe7f47ef4c91be856e5901d3",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00021-left.ppm",
+      "sha256": "a2ef9c6042f270281de995bcd3931b83b6c3d1e660d9391ea400a6a3874d19c6",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00021-right.ppm",
+      "sha256": "58a2a8ad8f783107d4c97b53355928a885811af9fe7f47ef4c91be856e5901d3",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00022-left.ppm",
+      "sha256": "a2ef9c6042f270281de995bcd3931b83b6c3d1e660d9391ea400a6a3874d19c6",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00022-right.ppm",
+      "sha256": "58a2a8ad8f783107d4c97b53355928a885811af9fe7f47ef4c91be856e5901d3",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00023-left.ppm",
+      "sha256": "a2ef9c6042f270281de995bcd3931b83b6c3d1e660d9391ea400a6a3874d19c6",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00023-right.ppm",
+      "sha256": "58a2a8ad8f783107d4c97b53355928a885811af9fe7f47ef4c91be856e5901d3",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00024-left.ppm",
+      "sha256": "a2ef9c6042f270281de995bcd3931b83b6c3d1e660d9391ea400a6a3874d19c6",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/pairs/00024-right.ppm",
+      "sha256": "58a2a8ad8f783107d4c97b53355928a885811af9fe7f47ef4c91be856e5901d3",
+      "bytes": 921615
+    },
+    {
+      "path": "run-a/scene-capture.json",
+      "sha256": "2d81367e6b67657aa1fe1aa1d66597f9dab208027a4e05bd4956164ec4d02105",
+      "bytes": 803
+    },
+    {
+      "path": "run-a/bring-up.json",
+      "sha256": "638238a26d09721d8fce4b9fd988e8c7b85a37dd1378faa45cd6a7b3143f119c",
+      "bytes": 1472934
+    },
+    {
+      "path": "run-a/attitude-gate.json",
+      "sha256": "6dbd53982b7823c2206ce1c8e0885dda88099eb94f6e5c5934f3b773e17ee44e",
+      "bytes": 1084
+    },
+    {
+      "path": "run-a/flight-state.json",
+      "sha256": "e81df69c07d503d48c155b407ee1a4fe6d6f19d8f44257d48ffc6ed290e5c472",
+      "bytes": 1244
+    },
+    {
+      "path": "run-a/end-state.json",
+      "sha256": "aab034af58c3005a5bbaa9310763078fda66753274fa9ce9edd346649bc9de81",
+      "bytes": 511
+    },
+    {
+      "path": "run-a/webots-tail.json",
+      "sha256": "4d9ad0bf4249ec4c907e7072a929fee7a6d1414f4f3a9aec52d65b877cc12dd3",
+      "bytes": 1184
+    },
+    {
+      "path": "run-a/sitl-tail.json",
+      "sha256": "575f79523149c2c52b6879146518acaa96b4602f30545d29a3d267dcf259878d",
+      "bytes": 1609
+    },
+    {
+      "path": "run-a/shutdown.json",
+      "sha256": "728a90207295eba21f9fe043e97a55b4baf7b431072521f1a0e86a106f4a1188",
+      "bytes": 53
+    },
+    {
+      "path": "run-a/health-events.jsonl",
+      "sha256": "9d725da07c60867e658ea7a2fd896cb93878ab97bc0593d526be301c67b7917e",
+      "bytes": 193
+    },
+    {
+      "path": "run-a/gps-aiding.json",
+      "sha256": "46bcdeda30fd1b0e009a6fe08f89239aa3cf26c4b1f85fe0a46140e07f2c57e5",
+      "bytes": 149
+    },
+    {
+      "path": "run-a/initializer-diagnostics.json",
+      "sha256": "b215b4653a848ffa58e672ce772b3a81083b4f47d04e3662b1155cfadc184137",
+      "bytes": 19931
+    },
+    {
+      "path": "run-a/truth-comparison.json",
+      "sha256": "363a0f7b578678b0aead6f5f15ad38f13d1a75ec7f96a8a8a12cccf982baaba5",
+      "bytes": 932591
+    },
+    {
+      "path": "run-a/disagreement.json",
+      "sha256": "1d19273a390afb21c78cc8e5cab80ec92478890409c19e6fe52131b17e08f5db",
+      "bytes": 1151
+    },
+    {
+      "path": "run-a/checks.json",
+      "sha256": "6dd28e6b1f2c26d73386b1d0705cb7bcca5856cf78bb5f667ae4290fe3baf7ec",
+      "bytes": 1528
+    },
+    {
+      "path": "run-a/log.txt",
+      "sha256": "500218b88283c0e0a8d7509c51cfcd6a6465f3fb15e58b044094e9a4ce509d84",
+      "bytes": 5355
+    },
+    {
+      "path": "run-a/simulator-pacing.json",
+      "sha256": "13d22fa3e570f406202adf7ee7cf0a5885b474e84b87c212e02873e0d7b9f6df",
+      "bytes": 848
+    },
+    {
+      "path": "preflight.json",
+      "sha256": "7e4b3d82ab175b056767099ff9c48f42faaa1e0a8b8cc02bc987a49677ba7865",
+      "bytes": 5447
+    },
+    {
+      "path": "manifest.json",
+      "sha256": "9a4dfbb4d8e1f407a297dd8e5987999546c2b504fe968de611674fe126f41aca",
+      "bytes": 21651
+    }
+  ],
+  "reasons": [
+    "all predeclared bounds met on the frozen route"
+  ],
+  "limitations": [
+    "E1 compares the scored window's publications against the controller's pose stream, which is read in this process for scoring only and sent to nothing: the estimator's feed carries stereo pairs and inertial samples and no other record. A publication with no truth sample inside the join tolerance is counted as unjoined rather than interpolated",
+    "the claimed arm was reached through a DECLARED ordered bring-up: a bounded exception window (plan sections 0.6 item 6, 0.8 item 7) whose elements, citations, flight and restoration readbacks are in bring-up.json. The exception changed only WHEN the aircraft could move -- and the aircraft's own height reference during the window was its barometer, because an external-nav height source does not exist before the estimator latches. It was lifted, with the vehicle's own readback as proof, before the scored window opened. The estimator's input was stereo and inertial throughout, the bridge's truth republish stayed off, and no predeclared bound was relaxed",
+    "a passing E1 is bounded by this route and this scene: two waypoints with 8 s holds indoors, never a general navigation claim",
+    "reset-signalling agreement (H2) records the adapter's reset counter; the firmware's posReset count rides the SITL log and is compared at integration",
+    "per-camera exposure offsets are not modelled; both eyes share the capture instant of the step in which they were read",
+    "the floor-plane metric-depth gap P01-C recorded at grazing incidence is not repaired by this run and its vertical channel does not inherit that honesty",
+    "this module self-registers on import and is also listed in embodied.cli COMMAND_MODULES, so both `python -m embodied localize-check` and the module entry point work: the self-registration is idempotent because running the module as an entry point imports it twice, once as __main__ and once under its package name"
+  ],
+  "command": [
+    "python",
+    "-m",
+    "embodied",
+    "localize-check",
+    "--config",
+    "configs/first_indoor.yaml",
+    "--mode",
+    "sensor-derived",
+    "--output",
+    "work/runs/p01-localization/p01l-e1ab-C1-20260930T173942Z"
+  ],
+  "started_at_utc": "2026-09-30T17:39:42+00:00",
+  "finished_at_utc": "2026-09-30T17:41:05+00:00",
+  "started_at_monotonic_s": 3521362.21342,
+  "finished_at_monotonic_s": 3521446.016116
+}

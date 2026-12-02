@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools==81.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "embodied"
+version = "0.1.0"
+description = "Visual-inertial pose estimate flying a simulated quadrotor with GPS off: the Webots/ArduPilot adapter, the estimator seam and the scored-flight command."
+readme = "README.md"
+requires-python = ">=3.11"
+# Exact pins. Every pin is the version this stage was developed and measured
+# against, so `python -m pip install -e '.[dev]'` cannot drift between two runs.
+dependencies = [
+    "numpy==2.4.4",
+    "PyYAML==6.0.3",
+    "pymavlink==2.4.49",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==9.0.3",
+    # The scene-admission tests measure FAST keypoints on real pairs; the runtime
+    # treats an absent cv2 as deferred_to_arm_gate, so this is a test dependency.
+    "opencv-python-headless==5.1.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

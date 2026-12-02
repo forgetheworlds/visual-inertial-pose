@@ -1,0 +1,27 @@
+{
+  "webots_mode": "realtime",
+  "sim_wall_clamp": true,
+  "evidence_class": "scored",
+  "controller": {
+    "enabled": true,
+    "gates": 23193,
+    "rule": "each basic time step holds at least its own duration of wall time; the schedule never runs early, so no catch-up sprint is possible",
+    "slept_s": 37.045,
+    "steps": 30681,
+    "timestep_ms": 2
+  },
+  "measured": {
+    "publications": 4377,
+    "wall_span_s": 48.507,
+    "sim_span_s": 41.102,
+    "span_ratio_sim_over_wall": 0.847,
+    "interval_ratio_percentiles": {
+      "p50": 0.872,
+      "p90": 1.026,
+      "p95": 1.083,
+      "max": 3.124,
+      "n": 4376
+    }
+  },
+  "ruling": "scored runs clamp sim/wall at <= 1x (owner ruling 2026-09-30, APPROVAL-RECORD 'F2's denominator'); fast-mode runs are iteration-only evidence, labelled here, and are never pooled with scored runs"
+}

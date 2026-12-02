@@ -1,0 +1,452 @@
+{
+  "bounds": {
+    "disagreement_max_m": 0.4,
+    "disagreement_p95_m": 0.2,
+    "error_max_horizontal_m": 0.15,
+    "error_max_vertical_m": 0.3,
+    "error_p95_horizontal_m": 0.1,
+    "error_p95_vertical_m": 0.15,
+    "max_publish_gap_ms": 100,
+    "published_state_age_max_ms": 40,
+    "sigma_max_m": 1.0,
+    "sigma_min_m": 0.02,
+    "state_lost_after_ms": 300,
+    "valid_fraction_min": 0.99,
+    "visual_update_fail_ms": 500,
+    "visual_update_warn_ms": 300
+  },
+  "bridge_truth_published": 0,
+  "bring_up": {
+    "arm_attempts": 2,
+    "attempted": true,
+    "blockers": [],
+    "closure_blockers": [],
+    "completed": true,
+    "excitation": {
+      "ends_with": "LAND (always), then the parameter restoration below, then the vehicle's own readback of it",
+      "lateral_setpoint": null,
+      "max_airtime_s": 6.0,
+      "mode": "ALT_HOLD",
+      "post_land_drain_s": 10.0,
+      "takeoff_altitude_m": 0.3,
+      "why_it_excites_propagation": "VioManager::initialized() needs timelastupdate written once (VioManager.cpp:651), which needs do_feature_propagate_update past the clone gate (:348), which needs >= 5 camera frames the zero-velocity updater declined (UpdaterZeroVelocity.cpp:246: mean disparity >= 1.0 px together with a chi2 or velocity violation). A climb supplies both terms: thrust makes the accelerometer read other than gravity, and at this rig's 554 px focal length ~2.7 mm of translation is ~1 px of disparity"
+    },
+    "flight": {
+      "armed_after_window": false,
+      "armed_at_utc": "2026-09-30T17:43:49.792+00:00",
+      "climb_rise_m": null,
+      "end_state": {
+        "armed": false,
+        "crash_disarm_statustexts": [],
+        "failures": [],
+        "mode": "LAND",
+        "phase": "excitation",
+        "pitch_deg": 0.0,
+        "published_attitude_rpy_rad": [
+          0.00736957714763843,
+          0.0019842685581977254,
+          0.0020114463241568117
+        ],
+        "roll_deg": 0.0,
+        "state": "measured_pass",
+        "tolerance_deg": 5.0,
+        "truth_attitude_rpy_rad": [
+          8.447870343085541e-18,
+          -6.716943253410864e-20,
+          -0.0010311056855048604
+        ],
+        "truth_time_ns": 28810000000
+      },
+      "imu_fed_at_arm": 5488,
+      "imu_fed_at_land": 7624,
+      "land_command_delay_s": 4.326,
+      "land_command_delay_unit": "land_command_delay_s is SIMULATOR seconds, the domain the airtime bound is declared in; land_command_delay_wall_s is the same interval on the host's clock and is recorded rather than judged",
+      "land_command_delay_wall_s": 5.006,
+      "land_commanded_at_utc": "2026-09-30T17:43:54.798+00:00",
+      "max_altitude_readback_m": 0.37,
+      "mode": "ALT_HOLD",
+      "mode_after_window": "LAND",
+      "motor_output_max_pwm": 1392,
+      "motor_output_samples": 287,
+      "pairs_fed_at_arm": 106,
+      "pairs_fed_at_land": 149,
+      "simulator_time_at_arm_s": 14.444,
+      "takeoff_command_ack": {
+        "result": 0
+      },
+      "takeoff_command_acks": [
+        {
+          "attempt": 1,
+          "result": 0
+        }
+      ],
+      "takeoff_commanded_after_arm_simulator_s": 1.22,
+      "takeoff_commanded_at_utc": "2026-09-30T17:43:51.202+00:00"
+    },
+    "height_source_statement": "baro supplied the aircraft's height during the bring-up window only; the claimed arm's vertical source is ExternalNav (EK3_SRC1_POSZ 6, restored and verified by the vehicle's own readback before the claimed arm). Baro supplied no horizontal position, no attitude and no velocity, and no truth reached the estimator",
+    "origin_datum": {
+      "altitude_msl_m": 584.0,
+      "is_a_pose_feed": false,
+      "latitude_deg": -35.363261,
+      "longitude_deg": 149.16523
+    },
+    "readback_observations": {
+      "restored": [
+        {
+          "at_utc": "2026-09-30T17:44:06.472+00:00",
+          "values": {
+            "ARMING_SKIPCHK": 0.0,
+            "EK3_SRC1_POSZ": 6.0,
+            "MOT_IDLE_SEC": 4.0,
+            "PILOT_SPD_UP": 2.5,
+            "TKOFF_SLEW_TIME": 2.0,
+            "TKOFF_THR_MAX": 0.8999999761581421
+          }
+        }
+      ],
+      "seam_after_window": [
+        {
+          "at_utc": "2026-09-30T17:44:06.491+00:00",
+          "values": {
+            "EK3_SRC1_POSXY": 6.0,
+            "EK3_SRC1_POSZ": 6.0,
+            "EK3_SRC1_VELXY": 6.0,
+            "EK3_SRC1_YAW": 6.0,
+            "VISO_TYPE": 1.0
+          }
+        }
+      ],
+      "window": [
+        {
+          "at_utc": "2026-09-30T17:43:42.507+00:00",
+          "values": {
+            "ARMING_SKIPCHK": null,
+            "EK3_SRC1_POSZ": 6.0,
+            "MOT_IDLE_SEC": null,
+            "PILOT_SPD_UP": null,
+            "TKOFF_SLEW_TIME": null,
+            "TKOFF_THR_MAX": null
+          }
+        },
+        {
+          "at_utc": "2026-09-30T17:43:42.618+00:00",
+          "values": {
+            "ARMING_SKIPCHK": 262152.0,
+            "EK3_SRC1_POSZ": 1.0,
+            "MOT_IDLE_SEC": 0.0,
+            "PILOT_SPD_UP": 0.30000001192092896,
+            "TKOFF_SLEW_TIME": 6.0,
+            "TKOFF_THR_MAX": 0.550000011920929
+          }
+        }
+      ]
+    },
+    "readbacks": {
+      "restored": {
+        "ARMING_SKIPCHK": 0.0,
+        "EK3_SRC1_POSZ": 6.0,
+        "MOT_IDLE_SEC": 4.0,
+        "PILOT_SPD_UP": 2.5,
+        "TKOFF_SLEW_TIME": 2.0,
+        "TKOFF_THR_MAX": 0.8999999761581421
+      },
+      "seam_after_window": {
+        "EK3_SRC1_POSXY": 6.0,
+        "EK3_SRC1_POSZ": 6.0,
+        "EK3_SRC1_VELXY": 6.0,
+        "EK3_SRC1_YAW": 6.0,
+        "VISO_TYPE": 1.0
+      },
+      "window": {
+        "ARMING_SKIPCHK": 262152.0,
+        "EK3_SRC1_POSZ": 1.0,
+        "MOT_IDLE_SEC": 0.0,
+        "PILOT_SPD_UP": 0.30000001192092896,
+        "TKOFF_SLEW_TIME": 6.0,
+        "TKOFF_THR_MAX": 0.550000011920929
+      }
+    },
+    "refusals": [
+      "Arm: Accels inconsistent"
+    ],
+    "simulator_windows": [
+      {
+        "budget_simulator_s": 60.0,
+        "elapsed_simulator_s": 6.19,
+        "elapsed_wall_s": 7.152,
+        "ended_by": "vehicle_armed",
+        "label": "the bring-up's wait for the vehicle's own pre-arm checks to clear",
+        "unit": "the budget is in SIMULATOR seconds and is spent against the simulator's own clock: the controller stamps every frame it sends with robot.getTime() (scenarios/compat/controllers/compat_vehicle_controller/sensors.py simulator_time_s), the frame carries it as sim_time_s, and the feed reads it on every record. A window declared in simulated seconds is spent against this clock, so the window means the same thing on a fast host and on a loaded one -- the unit probe's own windows already declare (\"a window measured in simulated time is comparable between the realtime and fast modes\", configs/first_indoor.yaml); the wall ceiling is budget / the declared realtime envelope's floor and only ends a window whose simulated budget was not spent",
+        "wall_ceiling_s": 120.0
+      },
+      {
+        "budget_simulator_s": 6.0,
+        "elapsed_simulator_s": 4.326,
+        "elapsed_wall_s": 5.006,
+        "ended_by": "land_commanded",
+        "label": "the excitation's declared airtime, arm readback to LAND",
+        "unit": "the budget is in SIMULATOR seconds and is spent against the simulator's own clock: the controller stamps every frame it sends with robot.getTime() (scenarios/compat/controllers/compat_vehicle_controller/sensors.py simulator_time_s), the frame carries it as sim_time_s, and the feed reads it on every record. A window declared in simulated seconds is spent against this clock, so the window means the same thing on a fast host and on a loaded one -- the unit probe's own windows already declare (\"a window measured in simulated time is comparable between the realtime and fast modes\", configs/first_indoor.yaml); the wall ceiling is budget / the declared realtime envelope's floor and only ends a window whose simulated budget was not spent",
+        "wall_ceiling_s": 12.0
+      },
+      {
+        "budget_simulator_s": 0.3,
+        "elapsed_simulator_s": 0.33,
+        "elapsed_wall_s": 0.373,
+        "ended_by": "simulator",
+        "label": "the override settle before the takeoff command",
+        "unit": "the budget is in SIMULATOR seconds and is spent against the simulator's own clock: the controller stamps every frame it sends with robot.getTime() (scenarios/compat/controllers/compat_vehicle_controller/sensors.py simulator_time_s), the frame carries it as sim_time_s, and the feed reads it on every record. A window declared in simulated seconds is spent against this clock, so the window means the same thing on a fast host and on a loaded one -- the unit probe's own windows already declare (\"a window measured in simulated time is comparable between the realtime and fast modes\", configs/first_indoor.yaml); the wall ceiling is budget / the declared realtime envelope's floor and only ends a window whose simulated budget was not spent",
+        "wall_ceiling_s": 0.6
+      },
+      {
+        "budget_simulator_s": 5.5,
+        "elapsed_simulator_s": 3.996,
+        "elapsed_wall_s": 4.633,
+        "ended_by": "altitude_reached",
+        "label": "the excitation's climb drain",
+        "unit": "the budget is in SIMULATOR seconds and is spent against the simulator's own clock: the controller stamps every frame it sends with robot.getTime() (scenarios/compat/controllers/compat_vehicle_controller/sensors.py simulator_time_s), the frame carries it as sim_time_s, and the feed reads it on every record. A window declared in simulated seconds is spent against this clock, so the window means the same thing on a fast host and on a loaded one -- the unit probe's own windows already declare (\"a window measured in simulated time is comparable between the realtime and fast modes\", configs/first_indoor.yaml); the wall ceiling is budget / the declared realtime envelope's floor and only ends a window whose simulated budget was not spent",
+        "wall_ceiling_s": 11.0
+      },
+      {
+        "budget_simulator_s": 10.0,
+        "elapsed_simulator_s": 10.032,
+        "elapsed_wall_s": 11.636,
+        "ended_by": "simulator",
+        "label": "the excitation's post-LAND descent drain",
+        "unit": "the budget is in SIMULATOR seconds and is spent against the simulator's own clock: the controller stamps every frame it sends with robot.getTime() (scenarios/compat/controllers/compat_vehicle_controller/sensors.py simulator_time_s), the frame carries it as sim_time_s, and the feed reads it on every record. A window declared in simulated seconds is spent against this clock, so the window means the same thing on a fast host and on a loaded one -- the unit probe's own windows already declare (\"a window measured in simulated time is comparable between the realtime and fast modes\", configs/first_indoor.yaml); the wall ceiling is budget / the declared realtime envelope's floor and only ends a window whose simulated budget was not spent",
+        "wall_ceiling_s": 20.0
+      }
+    ],
+    "throttle_override": {
+      "calibration": {
+        "PILOT_SPD_UP": 0.30000001192092896,
+        "RC3_DZ": 30.0,
+        "RC3_MAX": 1900.0,
+        "RC3_MIN": 1100.0,
+        "THR_DZ": 100.0
+      },
+      "calibration_observations": [
+        {
+          "at_utc": "2026-09-30T17:43:42.639+00:00",
+          "values": {
+            "MAV_GCS_SYSID": 255.0,
+            "PILOT_SPD_UP": 0.30000001192092896,
+            "RC3_DZ": 30.0,
+            "RC3_MAX": 1900.0,
+            "RC3_MIN": 1100.0,
+            "THR_DZ": 100.0
+          }
+        }
+      ],
+      "channel": 3,
+      "channel_name": "throttle",
+      "confirmed_at_utc": "2026-09-30T17:44:06.434+00:00",
+      "declared_climb_rate_ms": 0.3,
+      "gcs_system_id": 255.0,
+      "last_refresh_simulator_s": 18.752,
+      "link_source_system": 255,
+      "measured_climb_rate_ms": 0.2986,
+      "observed_after_release": 1000,
+      "observed_during_window": 1899,
+      "refresh_s": 0.5,
+      "refreshes": 7,
+      "released": true,
+      "released_at_utc": "2026-09-30T17:43:54.798+00:00",
+      "sent": true,
+      "sent_at_utc": "2026-09-30T17:43:49.792+00:00",
+      "sent_pwm": 1899
+    },
+    "throttle_statement": "the bring-up sent a bounded local throttle: ONE RC channel override (channel 3, 1899 us, a declared pilot climb rate of 0.3 m/s) while the declared window was in force, refreshed and then released, with the vehicle's own RC report as the evidence that it took and that it was lifted; the CLAIMED arm sends none -- it issues no RC, throttle or pulse command at all, and the session that owns its wire carries no such capability",
+    "window_clock": {
+      "declared_realtime_envelope": [
+        0.5,
+        1.5
+      ],
+      "frames_carrying_a_simulator_time_at_the_window_open": 2630,
+      "source": "the simulator's own clock: the controller stamps every frame it sends with robot.getTime() (scenarios/compat/controllers/compat_vehicle_controller/sensors.py simulator_time_s), the frame carries it as sim_time_s, and the feed reads it on every record. A window declared in simulated seconds is spent against this clock, so the window means the same thing on a fast host and on a loaded one -- the unit probe's own windows already declare (\"a window measured in simulated time is comparable between the realtime and fast modes\", configs/first_indoor.yaml)",
+      "wall_ceiling_rule": "budget_simulator_s / the envelope's floor: inside the declared envelope a budget of N simulated seconds cannot take longer than N/floor wall seconds"
+    },
+    "window_closed_at_utc": "2026-09-30T17:44:06.472+00:00",
+    "window_opened_at_utc": "2026-09-30T17:43:42.505+00:00",
+    "window_parameters": {
+      "ARMING_SKIPCHK": {
+        "restore": 0.0,
+        "window": 262152.0
+      },
+      "EK3_SRC1_POSZ": {
+        "restore": 6.0,
+        "window": 1.0
+      },
+      "MOT_IDLE_SEC": {
+        "restore": 4.0,
+        "window": 0.0
+      },
+      "PILOT_SPD_UP": {
+        "restore": 2.5,
+        "window": 0.3
+      },
+      "TKOFF_SLEW_TIME": {
+        "restore": 2.0,
+        "window": 6.0
+      },
+      "TKOFF_THR_MAX": {
+        "restore": 0.9,
+        "window": 0.55
+      }
+    },
+    "window_parameters_in_force": {
+      "end": "2026-09-30T17:44:06.472+00:00",
+      "parameters": {
+        "ARMING_SKIPCHK": {
+          "declared_restore_value": 0.0,
+          "declared_window_value": 262152.0,
+          "restore": 0.0,
+          "window": 262152.0
+        },
+        "EK3_SRC1_POSZ": {
+          "declared_restore_value": 6.0,
+          "declared_window_value": 1.0,
+          "restore": 6.0,
+          "window": 1.0
+        },
+        "MOT_IDLE_SEC": {
+          "declared_restore_value": 4.0,
+          "declared_window_value": 0.0,
+          "restore": 4.0,
+          "window": 0.0
+        },
+        "PILOT_SPD_UP": {
+          "declared_restore_value": 2.5,
+          "declared_window_value": 0.3,
+          "restore": 2.5,
+          "window": 0.30000001192092896
+        },
+        "TKOFF_SLEW_TIME": {
+          "declared_restore_value": 2.0,
+          "declared_window_value": 6.0,
+          "restore": 2.0,
+          "window": 6.0
+        },
+        "TKOFF_THR_MAX": {
+          "declared_restore_value": 0.9,
+          "declared_window_value": 0.55,
+          "restore": 0.8999999761581421,
+          "window": 0.550000011920929
+        }
+      },
+      "start": "2026-09-30T17:43:42.505+00:00"
+    }
+  },
+  "estimator_pin": {
+    "build_log": "work/runs/p01-localization/pin-evidence/build-openvins.log",
+    "build_success_marker": "OV_MSCKF BUILD OK",
+    "commit": "93adc241390d13e99232652cf05cbe18a93c7bea",
+    "executable": "estimator/ov_stream",
+    "library": "work/runs/p01-localization/pin-evidence/open_vins-2.7/ov_msckf/build/install/lib/libov_msckf_lib.dylib",
+    "name": "openvins",
+    "socket_port": 9021,
+    "tag": "v2.7",
+    "tarball_path": "work/runs/p01-localization/pin-evidence/open_vins-2.7.tar.gz",
+    "tarball_sha256": "0135af4acd8dc099c8b50fc51c9faf53fe69462d0e6bad9e986ad4090af02df8"
+  },
+  "imu_samples_fed": 27313,
+  "localization": "resolved",
+  "pairs_fed": 544,
+  "pairs_filed": 572,
+  "params_applied": {
+    "BARO1_GND_PRESS": 94503.328125,
+    "BARO2_GND_PRESS": 94503.765625,
+    "COMPASS_USE": 0.0,
+    "EK3_SRC1_POSXY": 6.0,
+    "EK3_SRC1_POSZ": 6.0,
+    "EK3_SRC1_VELXY": 6.0,
+    "EK3_SRC1_VELZ": 6.0,
+    "EK3_SRC1_YAW": 6.0,
+    "EK3_SRC2_POSXY": 0.0,
+    "EK3_SRC2_VELXY": 0.0,
+    "EK3_SRC2_YAW": 0.0,
+    "EK3_SRC3_POSXY": 0.0,
+    "EK3_SRC3_VELXY": 0.0,
+    "EK3_SRC3_YAW": 0.0,
+    "FS_EKF_ACTION": 1.0,
+    "GPS1_TYPE": 0.0,
+    "GPS2_TYPE": 0.0,
+    "INS_ACC2_ID": 2753036.0,
+    "INS_ACC_ID": 2753028.0,
+    "INS_GYR2_ID": 2752780.0,
+    "INS_GYR_ID": 2752772.0,
+    "MAV_GCS_SYSID": 255.0,
+    "VISO_DELAY_MS": 20.0,
+    "VISO_QUAL_MIN": 0.0,
+    "VISO_TYPE": 1.0
+  },
+  "published": 4301,
+  "reset_counter": 0,
+  "route_windows": [
+    {
+      "budget_simulator_s": 8.0,
+      "elapsed_simulator_s": 8.002,
+      "elapsed_wall_s": 9.313,
+      "ended_by": "simulator",
+      "label": "the hold at waypoint 1",
+      "unit": "the budget is in SIMULATOR seconds and is spent against the simulator's own clock: the controller stamps every frame it sends with robot.getTime() (scenarios/compat/controllers/compat_vehicle_controller/sensors.py simulator_time_s), the frame carries it as sim_time_s, and the feed reads it on every record. A window declared in simulated seconds is spent against this clock, so the window means the same thing on a fast host and on a loaded one -- the unit probe's own windows already declare (\"a window measured in simulated time is comparable between the realtime and fast modes\", configs/first_indoor.yaml); the wall ceiling is budget / the declared realtime envelope's floor and only ends a window whose simulated budget was not spent",
+      "wall_ceiling_s": 16.0
+    },
+    {
+      "budget_simulator_s": 8.0,
+      "elapsed_simulator_s": 8.002,
+      "elapsed_wall_s": 9.352,
+      "ended_by": "simulator",
+      "label": "the hold at waypoint 2",
+      "unit": "the budget is in SIMULATOR seconds and is spent against the simulator's own clock: the controller stamps every frame it sends with robot.getTime() (scenarios/compat/controllers/compat_vehicle_controller/sensors.py simulator_time_s), the frame carries it as sim_time_s, and the feed reads it on every record. A window declared in simulated seconds is spent against this clock, so the window means the same thing on a fast host and on a loaded one -- the unit probe's own windows already declare (\"a window measured in simulated time is comparable between the realtime and fast modes\", configs/first_indoor.yaml); the wall ceiling is budget / the declared realtime envelope's floor and only ends a window whose simulated budget was not spent",
+      "wall_ceiling_s": 16.0
+    },
+    {
+      "budget_simulator_s": 5.0,
+      "elapsed_simulator_s": 5.002,
+      "elapsed_wall_s": 5.993,
+      "ended_by": "simulator",
+      "label": "the post-route drain after the LAND command",
+      "unit": "the budget is in SIMULATOR seconds and is spent against the simulator's own clock: the controller stamps every frame it sends with robot.getTime() (scenarios/compat/controllers/compat_vehicle_controller/sensors.py simulator_time_s), the frame carries it as sim_time_s, and the feed reads it on every record. A window declared in simulated seconds is spent against this clock, so the window means the same thing on a fast host and on a loaded one -- the unit probe's own windows already declare (\"a window measured in simulated time is comparable between the realtime and fast modes\", configs/first_indoor.yaml); the wall ceiling is budget / the declared realtime envelope's floor and only ends a window whose simulated budget was not spent",
+      "wall_ceiling_s": 10.0
+    }
+  ],
+  "scored_publications": 2235,
+  "sensor_mode_label": "sensor-derived",
+  "shutdown": {
+    "exits": {
+      "sitl": -9,
+      "webots": 0
+    }
+  },
+  "simulator_pacing": {
+    "controller": {
+      "enabled": true,
+      "gates": 20488,
+      "rule": "each basic time step holds at least its own duration of wall time; the schedule never runs early, so no catch-up sprint is possible",
+      "slept_s": 31.633,
+      "steps": 29088,
+      "timestep_ms": 2
+    },
+    "evidence_class": "scored",
+    "measured": {
+      "interval_ratio_percentiles": {
+        "max": 1.849,
+        "n": 4300,
+        "p50": 0.876,
+        "p90": 1.034,
+        "p95": 1.094
+      },
+      "publications": 4301,
+      "sim_span_s": 40.316,
+      "span_ratio_sim_over_wall": 0.848,
+      "wall_span_s": 47.546
+    },
+    "ruling": "scored runs clamp sim/wall at <= 1x (owner ruling 2026-09-30, APPROVAL-RECORD 'F2's denominator'); fast-mode runs are iteration-only evidence, labelled here, and are never pooled with scored runs",
+    "sim_wall_clamp": true,
+    "webots_mode": "realtime"
+  },
+  "stage_id": "P01-L",
+  "truth_republish": false,
+  "truth_samples_read": 2732,
+  "valid_fraction": 1.0
+}

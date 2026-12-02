@@ -1,0 +1,22 @@
+{
+  "phase": "scored_route",
+  "tolerance_deg": 5.0,
+  "published_attitude_rpy_rad": [
+    0.0012589308150780898,
+    -0.009854677985436449,
+    -0.0040272384673171666
+  ],
+  "armed": true,
+  "mode": "LAND",
+  "crash_disarm_statustexts": [],
+  "state": "measured_pass",
+  "truth_attitude_rpy_rad": [
+    -9.876804087915706e-08,
+    5.0074774972865254e-08,
+    -0.004845451500677468
+  ],
+  "truth_time_ns": 61504000000,
+  "roll_deg": -5.658991891885606e-06,
+  "pitch_deg": 2.8690732671771255e-06,
+  "failures": []
+}

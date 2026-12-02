@@ -1,0 +1,47 @@
+[
+  {
+    "name": "bridge_truth_republish",
+    "status": "pass",
+    "detail": "the bridge sent no simulator pose for the whole run: the autopilot's external-navigation source had exactly one publisher, the adapter"
+  },
+  {
+    "name": "G4",
+    "status": "pass",
+    "detail": "GPS-off confirmed at runtime: 109 SYS_STATUS samples without the GPS-present bit, 0 GPS_RAW_INT samples without a fix, no GPS driver STATUSTEXT"
+  },
+  {
+    "name": "E1",
+    "status": "pass",
+    "detail": "over 2248 joined samples (0 unjoined): p95 horizontal 0.085 m, p95 vertical 0.072 m, max horizontal 0.132 m, max vertical 0.140 m against (0.10, 0.15, 0.15, 0.30) m"
+  },
+  {
+    "name": "F1/F3",
+    "status": "pass",
+    "detail": "1685 publishes; max gap 0.013 s against the 0.100 s bound"
+  },
+  {
+    "name": "F2",
+    "status": "pass",
+    "detail": "published-state age max 0.028 s against the 0.040 s bound"
+  },
+  {
+    "name": "H1",
+    "status": "pass",
+    "detail": "valid fraction 1.0000 against 0.99; outages [] s"
+  },
+  {
+    "name": "H3",
+    "status": "pass",
+    "detail": "p95 0.061 m, max 0.061 m against (0.20, 0.40) m"
+  },
+  {
+    "name": "H2/H4",
+    "status": "pass",
+    "detail": "machine state at the end of the scored window healthy (at process exit stopped); events ['initialized', 'stopped']; adapter resets 0"
+  },
+  {
+    "name": "end_state",
+    "status": "pass",
+    "detail": "the scored route ended level at rest: roll -0.00 deg, pitch -0.00 deg against the 5.0 deg tolerance, no crash disarm"
+  }
+]
